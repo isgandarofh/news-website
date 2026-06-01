@@ -1,0 +1,100 @@
+.liveCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardHeader {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding-top: 15px;
+  padding-bottom: 20px;
+}
+
+.cardHeader p {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #c31815;
+}
+
+.cardText p {
+  padding-top: 12px;
+  font-family: Serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.locationCard {
+  margin-top: 45px;
+}
+
+.title p {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #2a2a2a;
+  padding-bottom: 15px;
+}
+
+.cardContent {
+  border-radius: 2px;
+  background-color: #fff;
+  padding: 30px 20px;
+  margin-top: 10px;
+}
+
+.cardContent p {
+  font-family: "nunito-sans";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #141414;
+}
+
+.cardContent input {
+  margin-top: 16px;
+  width: 100%;
+  padding: 17px 23px;
+  border-radius: 2px;
+  border-width: 1px;
+  border-color: rgba(20, 20, 20, 0.2);
+}
+
+.cardContent input::placeholder {
+  font-family: "Poppins";
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #141414;
+}
+
+.cardContent button {
+  margin-top: 20px;
+  width: 100px;
+  height: 40px;
+  border-radius: 2px;
+  background-color: #c31815;
+  border: none;
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 15px;
+  letter-spacing: 1.6px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #fff;
+}

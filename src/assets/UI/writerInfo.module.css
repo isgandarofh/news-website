@@ -1,0 +1,30 @@
+.writerInfo {
+  padding-top: 30px;
+  display: flex;
+  gap: 25px;
+  margin-top: auto;
+}
+
+.timeInfo p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.otherInfo {
+  display: flex;
+  gap: 5px;
+  align-items: baseline;
+}
+
+.otherInfo p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}

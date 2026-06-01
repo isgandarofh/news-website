@@ -1,0 +1,60 @@
+footer {
+    margin-top: 50px;
+  background-color: #0e1e32;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px 0px 50px 0px;
+}
+
+.contentLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.contentLeft p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 210%;
+  letter-spacing: 2%;
+  color: #fff;
+}
+
+.contentCenter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contentCenter p {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 210%;
+  letter-spacing: 2%;
+  color: #fff;
+}
+
+
+.contentRight ul{
+    display: flex;
+    gap: 40px;
+}
+
+.contentRight ul li{
+    font-family: "Poppins";
+font-weight: 500;
+font-size: 15px;
+line-height: 210%;
+letter-spacing: 2%;
+text-align: center;
+color: #fff;
+
+}

@@ -1,0 +1,331 @@
+.detailedContentContainer {
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+img {
+  cursor: pointer;
+}
+
+.detailFirstSection {
+  background-color: #0e1e32;
+  position: relative;
+}
+
+.detailFirstSection h1 {
+  padding-top: 60px;
+  padding-bottom: 240px;
+  font-family: Serif;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #fff;
+  text-align: center;
+}
+
+.detailFirstSection img {
+  width: 1040px;
+  position: absolute;
+  bottom: -80%;
+}
+
+.detailedContent .detailedContentContainer {
+  display: flex;
+  gap: 90px;
+  padding-top: 310px;
+}
+
+.detailedTexts{
+  position: relative;
+}
+
+.detailedTexts p {
+  padding-top: 15px;
+  font-family: "nunito-sans";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.rightCardsTitle h2 {
+  padding-top: 50px;
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  width: max-content;
+}
+
+.rightCards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.nextNewsTitle h3 {
+  margin-top: 50px;
+  padding: 25px 0px;
+  font-family: Serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 42px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+  border: 1px solid #c31815;
+  border-left: none;
+  border-right: none;
+}
+
+.nextNewsImg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.nextNewsImg p {
+  font-family: "nunito-sans";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  max-width: 540px;
+  color: #2a2a2a;
+}
+
+.nextNewsImg span {
+  color: #c31815;
+}
+
+.signUpBox {
+  margin-top: 50px;
+  padding: 40px 35px;
+  border-top: 4px solid #2a2a2a;
+  background-color: #ffffff;
+  border-radius: 3px;
+  box-shadow: 0px 2px 14px 0px rgba(42, 42, 42, 0.24);
+}
+
+.signUpBox h4 {
+  font-family: Serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+  padding-bottom: 10px;
+}
+
+.signUpBox span {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.signUpBox button {
+  margin-top: 25px;
+  width: 240px;
+  height: 40px;
+  background-color: #c31815;
+  border: none;
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 15px;
+  letter-spacing: 1.6px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.newsHashtag {
+  padding-top: 55px;
+  display: flex;
+  gap: 20px;
+}
+
+.hashtagBox {
+  width: 100px;
+  height: 30px;
+  background-color: #f6dddc;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hashtagBox span {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 1.62px;
+  text-align: center;
+  vertical-align: bottom;
+  text-transform: uppercase;
+  color: #c31815;
+}
+
+.actionsLeft {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.newsActionsInfo {
+  padding-top: 40px;
+  padding-bottom: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(42, 42, 42, 0.2);
+}
+
+.newsActionsInfo span {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actionsRight {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.authorInfo {
+  margin-top: 35px;
+  display: flex;
+  gap: 25px;
+}
+
+.authorImg {
+  border-radius: 50%;
+}
+
+.authorText span {
+  font-family: "nunito-sans";
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.authorText h3 {
+  padding-top: 5px;
+  font-family: "nunito-sans";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+.authorText p {
+  padding-top: 10px;
+  font-family: "nunito-sans";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+  max-width: 355px;
+}
+
+.authorText p span {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #c31815;
+}
+
+.authorBtn {
+  margin-left: auto;
+}
+
+.authorBtn button {
+  width: 145px;
+  height: 40px;
+  border: 1px solid #efbfbe;
+  border-radius: 2px;
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 15px;
+  letter-spacing: 1.6px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #c31815;
+}
+
+.relatedSection {
+  margin-top: 40px;
+}
+
+.relatedCards {
+  display: flex;
+  gap: 22px;
+}
+
+.relatedTitle h5 {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 147%;
+  color: #222222;
+  padding-bottom: 55px;
+}
+
+.newsActionsLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 35px;
+  position: absolute;
+  top: 20px;
+  left: -100px;
+}
+
+.newsActionsLeft span {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: #2a2a2a;
+}
+
+
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
