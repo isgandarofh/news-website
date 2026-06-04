@@ -10,7 +10,7 @@ export default function Home() {
     useEffect(() => {
         axios
             .get(
-                "https://newsapi.org/v2/everything?q=health&apiKey=b6088b027f9b46bf8ada6ec88c80afcd"
+                "/api/v2/everything?q=football&apiKey=b6088b027f9b46bf8ada6ec88c80afcd"
             )
             .then((response) => {
                 console.log(response.data);
@@ -22,17 +22,13 @@ export default function Home() {
     }, []);
 
 
-    console.log(posts);
-
     return (
         <div>
             <div>
-
                 <FirstSection data={posts} />
                 <BreakingNews />
-                <NewsContent />
-                <EditorsPicks />
-
+                <NewsContent data = {posts}/>
+                <EditorsPicks data={posts} />
             </div>
         </div>
     )

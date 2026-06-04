@@ -13,14 +13,26 @@ import moreIcon from "../../../public/icon/Vector (22).png"
 import relatedCardImg from "../../../public/img/image 55.png"
 import redLikeIcon from "../../../public/icon/Vector (19).png"
 import DetailPageCard from '../components/NewsDetailPage/DetailPageCard'
+import { useLocation } from "react-router-dom";
+
+
 export default function NewsDetailPage() {
+
+  const { state } = useLocation();
+  const article = state?.article;
+  const articles = state?.articles || [];
+
+    console.log(state)
+    console.log(articles);
+    
   return (
+
     <div className={classes.newsDetailPage}>
       <div className={classes.detailFirstSection}>
         <div className="container">
           <div className={classes.detailedContentContainer}>
-            <h1>John Lewis, civil rights giant, crosses infamous Selma bridge one final time</h1>
-            <img src={newsImg} alt="" />
+            <h1>{article?.title}</h1>
+            <img src={article?.urlToImage} alt={article?.title} />
           </div>
         </div>
 
@@ -42,42 +54,9 @@ export default function NewsDetailPage() {
               <img width={12} src={favIcon} alt="" />
 
             </div>
-            <WriterInfo time="12" writer="By Carolina Cassey" read="4" />
-            <p>Crowds watched solemnly as the body of Rep. John Lewis crossed the Edmund Pettus Bridge one final time, 55 years after the civil rights icon marched for peace and was met with brutality in Selma, Alabama.
-              <br /><br />
-              Body bearers from the U.S. armed forces placed the late Georgia congressman and civil rights icon onto a horse-drawn caisson Sunday at the Brown Chapel African Methodist Episcopal Church. From there, the public were allowed to line up to honor Lewis for about a half-mile to the foot of the bridge.
-              <br /><br />
-              Rep. Terri Sewell, D-Al., thanked Lewis’ family during a ceremony at the chapel for sharing the congressman with the public for so many years.
-              <br /><br />
-              “Our nation is better off because of John Robert Lewis,” she remarked. “My life is better, Selma is better, this nation and this world is better because of John Robert Lewis.”</p>
-            <div className={classes.nextNewsTitle}>
-              <h3>Solemn crowds watch as Lewis, who died earlier this month at the age of 80, is borne by caisson over Edmund Pettus Bridge</h3>
-            </div>
-            <div className={classes.nextNewsImg}>
-              <img width={580} src={nextNewsImg} alt="" />
-              <p>The casket of late U.S. Rep. John Lewis, a pioneer of the civil rights movement who died July 17, is carried outside the Brown Chapel A.M.E. Church, in Selma, Ala., on July 26, 2020.  <span>Christopher Aluka Berry / Reuters </span></p>
-            </div>
-            <p>Crowds waited for Lewis’ body at the foot of the bridge, where he was met by Alabama state troopers, who safely escorted him across and on to the state capitol.
-              <br /><br />
-              “His final march, that final crossing, so different than the first, speaks to the legacy that he leaves behind and the lives that he changed,” Sewell said. "It’s poetic justice that this time, Alabama state troopers will see John to his safety. "
-              <br /><br />
-              As the horse-drawn caisson approached the bridge, those in the masses on the sidewalk could be heard singing for Lewis. In an emotional moment, the voices stopped as Lewis' casket began to make its way across the bridge in silent reverence.
-              <br /><br />
-              Lewis, who died earlier this month at the age of 80, made his last journey across the Edmund Pettus Bridge with only his family to join him.
-              <br /><br />
-              Lewis' son, brothers and sister followed behind the caisson along Lewis' longtime chief of staff wearing shirts emblazoned with the words "Good Trouble," a nod to Lewis' view on activism.
-            </p>
+            <WriterInfo time="12" writer={article?.author || "Unknown Author"} read="4" />
+            <p>{article?.description}</p>
 
-            <div className={classes.nextNewsImg}>
-              <img width={580} src={nextNewsImg2} alt="" />
-              <p>The casket of Rep. John Lewis moves over the Edmund Pettus Bridge by horse drawn carriage during a memorial service for Lewis in Selma, Ala., on July 26, 2020.
-                <span>John Bazemore / AP</span></p>
-            </div>
-            <p>The 16-term lawmaker, often called the conscience of Congress, was a giant of the civil rights movement of the 1960s. Lewis was only 25 when he believed Alabama troopers would kill him on the peaceful march for voting rights across the bridge on March 7, 1965, known today as “Bloody Sunday.”
-              <br /><br />
-              Lewis suffered a fractured skull and was one of dozens of nonviolent protesters who were hospitalized. News coverage of the brutal beatings prompted increased pressure on Congress to pass the 1965 Voting Rights Act, to bar states from enforcing discriminatory laws that had long hindered prospective Black voters.
-              <br /><br />
-              And though Lewis is possibly best known for his march in Selma, he had already emerged as a leading voice in the fight for equal rights and had been arrested a number of times for the cause by that time.</p>
             <div className={classes.signUpBox}>
               <h4>Sign up for The NBC News Newsletter</h4>
               <span>By Caroline Casey</span>
@@ -119,7 +98,8 @@ export default function NewsDetailPage() {
                 <img width={18} src={moreIcon} alt="" />
               </div>
             </div>
-            <div className={classes.authorInfo}>
+            {
+              <div className={classes.authorInfo}>
               <div className={classes.authorImg}>
                 <img width={80} src={authorImg} alt="" />
               </div>
@@ -132,13 +112,14 @@ export default function NewsDetailPage() {
                 <button>Follow</button>
               </div>
             </div>
+            }
           </div>
           <div className={classes.rightCards}>
             <div className={classes.rightCardsTitle}>
               <h2>Recommended for you</h2>
             </div>
-            <DetailPageCard />
-            <DetailPageCard />
+            
+            {/* <DetailPageCard /> */}
 
           </div>
         </div>
@@ -148,10 +129,9 @@ export default function NewsDetailPage() {
               <h5>Related Topics</h5>
             </div>
             <div className={classes.relatedCards}>
-              <DetailPageCard />
-              <DetailPageCard />
-              <DetailPageCard />
-              <DetailPageCard />
+              {articles.slice(1,5).map((item,index)=>(
+              <DetailPageCard key={index} article={item} />
+              ))}
             </div>
           </div>
         </div>

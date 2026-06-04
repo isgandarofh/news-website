@@ -6,15 +6,18 @@ import shareIcon from "../../../../public/icon/Vector (17).png"
 import classes from "./detailPageCard.module.css"
 
 
-export default function DetailPageCard() {
+export default function DetailPageCard({ article }) {
+    console.log(article);
+    
+    if (!article) return null;
     return (
         <div className={classes.relatedCard}>
             <div className={classes.cardImg}>
-                <img width={250} src={relatedCardImg} alt="" />
+                <img width={250} src={article.urlToImage} alt="" />
             </div>
             <div className={classes.cardBottom}>
                 <div className={classes.cardText}>
-                    <p>India & Its Magnetic Charm For Foreign Investments</p>
+                    <p>{article.description}</p>
                 </div>
                 <div className={classes.line}></div>
                 <div className={classes.cardActions}>
